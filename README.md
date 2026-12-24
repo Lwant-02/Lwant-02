@@ -18,6 +18,7 @@
 | 📝 | **[Kippy](https://heykippy.app)** | A macOS app for capturing notes, tasks and reminders without switching apps. |
 | 🎉 | **[Khae Lik Dai](https://khaelikdai.com)** | A party game for the Shan community. |
 | 🎹 | **[Thock](https://thock.nawmain.dev)** | Mechanical keyboard sounds for every app on your Mac. 25 switch packs, your last key in the notch, nothing you type kept or sent. |
+| 🔔 | **[builderstack](https://builderstack.dev)** | Icons that move and play their own sound when you press them, for web and mobile apps. 6,000+ icons in ten styles, 100 of them free. |
 
 ---
 
