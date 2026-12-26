@@ -4,7 +4,7 @@
 
 # Hey, I'm Lwant
 
-I'm Sai Naw Main, a software engineer.<br>I build web and macOS apps that make everyday life a little easier.
+Officially known as Sai Naw Main, a software engineer.<br>I build web and macOS apps that make everyday life a little easier.
 
 **[nawmain.dev](https://nawmain.dev)**
 
