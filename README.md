@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://nawmain.dev"><img src="https://builderstack.dev/readme/laptop.svg" alt="Laptop" width="88"></a>
-
-# Hey, I'm Lwant
+<a href="https://nawmain.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg"><img src="docs/banner.svg" alt="Hey, I'm Lwant. Five keys spell the name, and each one brings up something I've built: a rocket, a note, a sound, a gift and a pencil." width="100%"></picture></a>
 
 Officially known as Sai Naw Main, a software engineer.<br>I build web and macOS apps that make everyday life a little easier.
 
@@ -14,7 +12,7 @@ Officially known as Sai Naw Main, a software engineer.<br>I build web and macOS 
 
 ### Things I've built
 
-<a href="https://builderstack.dev"><img src="https://builderstack.dev/readme/rocket.svg" alt="Rocket" width="44" align="left"></a>
+<a href="https://builderstack.dev"><img src="https://builderstack.dev/readme/rocket.svg?color=2f6bff" alt="Rocket" width="44" align="left"></a>
 
 **[builderstack](https://builderstack.dev)**<br>Resources to build your next app.
 
@@ -26,11 +24,11 @@ Officially known as Sai Naw Main, a software engineer.<br>I build web and macOS 
 
 **[Thock](https://thock.nawmain.dev)**<br>Keyboard sounds for your Mac.
 
-<a href="https://khaelikdai.com"><img src="https://builderstack.dev/readme/gift.svg" alt="Gift" width="44" align="left"></a>
+<a href="https://khaelikdai.com"><img src="https://builderstack.dev/readme/gift.svg?color=ec3f86" alt="Gift" width="44" align="left"></a>
 
 **[Khae Lik Dai](https://khaelikdai.com)**<br>A party game, played in Shan.
 
-<a href="https://likdai.shantype.com"><img src="https://builderstack.dev/readme/edit.svg" alt="Pencil" width="44" align="left"></a>
+<a href="https://likdai.shantype.com"><img src="https://builderstack.dev/readme/edit.svg?color=12995a" alt="Pencil" width="44" align="left"></a>
 
 **[LikDai](https://likdai.shantype.com)**<br>A typing tutor for Shan and English.
 
