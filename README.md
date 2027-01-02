@@ -10,27 +10,17 @@ Officially known as Sai Naw Main, a software engineer.<br>I build web and macOS 
 
 <br>
 
+<div align="center">
+
 ### Things I've built
 
-<a href="https://builderstack.dev"><img src="https://builderstack.dev/readme/rocket.svg?color=2f6bff" alt="Rocket" width="44" align="left"></a>
+<a href="https://builderstack.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/projects/builderstack-dark.svg"><img src="docs/projects/builderstack.svg" alt="builderstack: Resources to build your next app." width="824"></picture></a>
+<a href="https://heykippy.app"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/projects/kippy-dark.svg"><img src="docs/projects/kippy.svg" alt="Kippy: Notes and reminders on your Mac." width="410"></picture></a>
+<a href="https://thock.nawmain.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/projects/thock-dark.svg"><img src="docs/projects/thock.svg" alt="Thock: Keyboard sounds for your Mac." width="410"></picture></a>
+<a href="https://khaelikdai.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/projects/khae-lik-dai-dark.svg"><img src="docs/projects/khae-lik-dai.svg" alt="Khae Lik Dai: A party game, played in Shan." width="410"></picture></a>
+<a href="https://likdai.shantype.com"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/projects/likdai-dark.svg"><img src="docs/projects/likdai.svg" alt="LikDai: A typing tutor for Shan and English." width="410"></picture></a>
 
-**[builderstack](https://builderstack.dev)**<br>Resources to build your next app.
-
-<a href="https://heykippy.app"><img src="https://builderstack.dev/readme/note.svg?color=7c5cf5" alt="Note" width="44" align="left"></a>
-
-**[Kippy](https://heykippy.app)**<br>Notes and reminders on your Mac.
-
-<a href="https://thock.nawmain.dev"><img src="https://builderstack.dev/readme/sound-on.svg?color=f26b1d" alt="Sound on" width="44" align="left"></a>
-
-**[Thock](https://thock.nawmain.dev)**<br>Keyboard sounds for your Mac.
-
-<a href="https://khaelikdai.com"><img src="https://builderstack.dev/readme/gift.svg?color=ec3f86" alt="Gift" width="44" align="left"></a>
-
-**[Khae Lik Dai](https://khaelikdai.com)**<br>A party game, played in Shan.
-
-<a href="https://likdai.shantype.com"><img src="https://builderstack.dev/readme/edit.svg?color=12995a" alt="Pencil" width="44" align="left"></a>
-
-**[LikDai](https://likdai.shantype.com)**<br>A typing tutor for Shan and English.
+</div>
 
 <br>
 
